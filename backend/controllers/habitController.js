@@ -288,15 +288,6 @@ async function getHabitById(habitID) {
 }
 
 export async function habitSchemaManager(req, res) {
-  const apiKey = req.headers["x-api-key"];
-  const MY_API_KEY = process.env.MY_API_KEY;
-
-  if (apiKey !== MY_API_KEY) {
-    return res.status(StatusCodes.UNAUTHORIZED).json({
-      msg: "You are unauthorized to do this",
-    });
-  }
-
   const userID = req.user.userID;
 
   const user = await User.findById(userID);
