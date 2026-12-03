@@ -9,7 +9,7 @@ The **Winning Habit App** is a productivity-focused web application designed to 
 
 ## Usage
 
-Visit [https://winninghabits.app](https://winninghabits.app), make and account and create what you want to make a habit of. The app uses a **progressive streak-based system** to gamify habit tracking.
+Visit [https://winninghabits.app](https://winninghabits.app), make an account and create what you want to make a habit of. The app uses a **progressive streak-based system** to gamify habit tracking.
 
 Each day you complete your habit and it adds to the points:
 
